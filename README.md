@@ -1,98 +1,100 @@
 <div align="center">
-  <h1>Hi there, I'm Moses Maina 👋</h1>
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=2800&color=00FF9F&center=true&vCenter=true&width=650&lines=Fullstack+Web+Developer;Software+Developer;MERN+Stack+Enthusiast;Turning+designs+into+scalable+web+apps" alt="Typing SVG" />
+
+# Hi there, I'm Moses Maina 👋
+
+### Securing the web, one system at a time.
+
 </div>
 
 ---
 
-### 📫 Connect With Me
+### 📬 Connect With Me
 
-<p align="center">
-  <a href="mailto:mosejr579@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://wa.me/254792829822"> <!-- ← Replace with your actual WhatsApp number -->
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="https://linkedin.com/in/moses-maina-0316b53a3">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://moses-maina09.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+<div align="center">
+
+[[Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mosejr579@gmail.com)
+[[WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/254000000000)
+[[LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moses-maina-0316b53a3)
+[[Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://moses-maina09.netlify.app/)
+
+</div>
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm **Moses Maina**, a passionate **Frontend Web Developer** and **Software Developer** from **Chuka, Kenya**.
+I'm Moses Maina, a **Cybersecurity Student & Aspiring Security Analyst** from Chuka, Kenya.
 
-- 🔭 Currently building modern, responsive web experiences
-- 🌱 Always improving my skills in the **MERN stack** and full-stack development
-- 💡 I love clean code, great UI/UX, and turning beautiful designs into functional applications
-- 📍 Based in Kenya | Open to collaborations and remote opportunities
+- 🛡️ Transitioned from Web Development to Cybersecurity — I know how websites are built, now I'm learning how to break and secure them
+- 🐍 Using Python for automation, OSINT, and security tooling
+- 🌱 Currently learning: Networking, Linux, Ethical Hacking, Web Security (XSS, SQLi, Auth, Sessions & Cookies)
+- 💡 I love understanding how attacks work — so I can defend against them
+- 🤖 Currently building: **YouTube Notes Agent** - Python automation that turns YouTube lectures into study notes
+- 📍 Based in Kenya | Open to collaborations, CTFs, and internships
+
+---
 
 ### 🛠️ Technologies
 
-**Frontend**  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,javascript&perline=4" alt="Frontend" />
+**Cybersecurity**
+<p>
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
 </p>
 
-**Backend & Database**  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&perline=4" alt="Backend" />
+**Languages & Scripting**
+<p>
+<img src="https://skillicons.dev/icons?i=python,bash,html,css,js,linux&theme=dark" />
 </p>
 
-**Tools**  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,tailwind&perline=3" alt="Tools" />
+**Web & Tools (From My Web Dev Background)**
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,mysql,vscode,github,git&theme=dark" />
 </p>
 
 ---
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Moses-Designs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Moses-Designs&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-</p>
+[Moses's GitHub stats](https://github-readme-stats.vercel.app/api?username=Moses-Designs&show_icons=true&theme=dark&hide_border=true)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moses-Designs&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+[Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Moses-Designs&layout=compact&theme=dark&hide_border=true)
+
+---
 
 ### 🌟 Featured Projects
 
-- **[EduHub](https://github.com/Moses-Designs/EduHub)** — Modern responsive high school website with dynamic homepage, admissions, and student life sections.
-- **[Digital-Clock](https://github.com/Moses-Designs/Digital-Clock)** — Clean digital clock built with HTML, CSS & JS.
+- **[youtube-notes-agent](https://github.com/Moses-Designs/youtube-notes-agent)** — Python automation tool: YouTube captions → AI summary → Word notes. Built with Python + Ollama.
+- **[Python](https://github.com/Moses-Designs/Python)** — My Python learning + automation & security scripts.
+- **[EduHub](https://github.com/Moses-Designs/EduHub)** — Modern responsive high school website. Now I study it for web security flaws.
 - **[My-Portfolio](https://github.com/Moses-Designs/My-Portfolio)** — My personal portfolio website.
+- **[Digital-Clock](https://github.com/Moses-Designs/Digital-Clock)** — Clean digital clock built with HTML, CSS & JS.
 - **[Routine-Tracker](https://github.com/Moses-Designs/Routine-Tracker)** — Habit/routine tracking app.
 
 ---
 
-### 📫 Connect With Me(Again)
-
-<p align="center">
-  <a href="mailto:mosejr579@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://wa.me/254792829822"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://linkedin.com/in/moses-maina-0316b53a3"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://moses-maina09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-</p>
+### 📬 Connect With Me (Again)
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Moses-Designs&color=00FF9F&style=flat&label=Profile+Views" alt="Profile views" />
+
+[[Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mosejr579@gmail.com)
+[[WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/254000000000)
+[[LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moses-maina-0316b53a3)
+[[Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://moses-maina09.netlify.app/)
+
+[image](https://komarev.com/ghpvc/?username=Moses-Designs&color=0e75b6&style=flat)
+
 </div>
 
 ---
 
-> **"Experience is the name everyone gives to their mistakes."**  
+> "Experience is the name everyone gives to their mistakes."
 > — Oscar Wilde
 
 ✨ Thanks for stopping by! Feel free to explore my projects and reach out if you'd like to collaborate.
 
 ---
 
-*Made with ❤️ in Chuka, Kenya*
+**Made with ❤️ in Chuka, Kenya**
