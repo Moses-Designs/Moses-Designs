@@ -50,4 +50,4 @@ Now I’m focused on learning how they’re attacked — and more importantly, h
 ## 📜 Certifications
 
 - **Cisco Introduction to Cybersecurity** - Cisco - Dec 2026
-    - [View Badge](PASTE YOUR CREDLY LINK HERE)
+    - [View Badge](https://www.credly.com/earner/earned/share/e1cc9f31-cef3-469c-bf08-13d481ad1286)
