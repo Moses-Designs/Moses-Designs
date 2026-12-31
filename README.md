@@ -30,10 +30,10 @@ I started in **Web Development**, so I understand how applications are built.
 Now I’m focused on learning how they’re attacked — and more importantly, how to defend them.
 
 - 🛡️ Transitioning from building websites → securing them
-- 🐍 Using **Python** for automation, OSINT, and security tools
-- 🔍 Deeply interested in **Web Security** (XSS, SQLi, Auth, Sessions, Cookies)
+- 🐍 Building Wazuh home lab + learning Splunk / SIEM queries
+- 🔍 Triaging alerts, analysing logs, and writing incident reports
 - 🐧 Comfortable in Linux environments
-- 📍 Open to collaborations, CTFs, and internship opportunities
+- 📍 Open to SOC intern / Attachment opportunities
 
 ---
 
@@ -42,6 +42,6 @@ Now I’m focused on learning how they’re attacked — and more importantly, h
 ```text
 → Networking Fundamentals
 → Linux System Administration
-→ Ethical Hacking & Penetration Testing
-→ Web Application Security
+→ SOC Operations - TryHackMe SOC Level 1
+→ SIEM - Wazyh + Splunk
 → Python for Security Automation
