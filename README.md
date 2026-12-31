@@ -45,3 +45,9 @@ Now I’m focused on learning how they’re attacked — and more importantly, h
 → SOC Operations - TryHackMe SOC Level 1
 → SIEM - Wazuh + Splunk
 → Python for Security Automation
+
+
+## 📜 Certifications
+
+- **Cisco Introduction to Cybersecurity** - Cisco - Dec 2026
+    - [View Badge](PASTE YOUR CREDLY LINK HERE)
