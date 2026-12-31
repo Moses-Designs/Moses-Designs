@@ -46,8 +46,8 @@ Now I’m focused on learning how they’re attacked — and more importantly, h
 → SIEM - Wazuh + Splunk
 → Python for Security Automation
 
-
 ## 📜 Certifications
 
 - **Cisco Introduction to Cybersecurity** - Cisco - Dec 2026
     - [View Badge](https://www.credly.com/earner/earned/share/e1cc9f31-cef3-469c-bf08-13d481ad1286)
+    - Skills: Cybersecurity, Network Security, Cryptography, Risk Management
