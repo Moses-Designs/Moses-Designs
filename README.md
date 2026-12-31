@@ -2,7 +2,7 @@
   
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Moses+Maina+%F0%9F%91%8B;Cybersecurity+Student;Aspiring+Security+Analyst;From+Chuka%2C+Kenya" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Moses+Maina+%F0%9F%91%8B;Cybersecurity+Student;Aspiring+Security+Analyst;From+Kirinyaga%2C+Kenya" alt="Typing SVG" />
   </a>
 
   <br><br>
@@ -24,7 +24,7 @@
 
 ### 👨‍💻 About Me
 
-I'm **Moses Maina**, a Cybersecurity student and aspiring Security Analyst based in **Chuka, Kenya**.
+I'm **Moses Maina**, a Cybersecurity student and aspiring Security Analyst based in **Kirinyaga, Kenya**.
 
 I started in **Web Development**, so I understand how applications are built.  
 Now I’m focused on learning how they’re attacked — and more importantly, how to defend them.
