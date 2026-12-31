@@ -43,5 +43,5 @@ Now I’m focused on learning how they’re attacked — and more importantly, h
 → Networking Fundamentals
 → Linux System Administration
 → SOC Operations - TryHackMe SOC Level 1
-→ SIEM - Wazyh + Splunk
+→ SIEM - Wazuh + Splunk
 → Python for Security Automation
